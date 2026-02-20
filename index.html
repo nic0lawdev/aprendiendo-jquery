@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>jquery pruebas</title>
+    <link rel="stylesheet" href="./style.css" />
+    
+  </head>
+  <body>
+    <div class="contenedor-centrado" >
+      <h1 class="title">iniciar sesion</h1>
+      <p class="paraOcultar"> una vez se presione el boton esto deberia de ocultarse</p>
+      <p class="paraMostrar" style="display: none;"> una vez se presione el boton esto deberia de mostrarse</p>
+      <p class="parrafo" >este es un parrafo de prueba   </p>
+
+
+    <p class="paraMostrarConTransicion" style="display: none;">parrafo para mostra con transicion</p>
+        <ul class="lista">
+            <li >Hermano 1</li>
+            <li>Hermano 2</li>
+            <li>Hermano 3</li>
+            <li>Hermano 4</li>
+        </ul>
+        <button onclick="togleContent()"> presione aca!</button>
+    <button class="btn" onclick="mostrarCard()">iniciar sesion</button>
+
+
+    </div>
+    <div class="card-pruebas btn widht-100 ">
+      <h2 class="title color-white"> hola gente prueba 1</h2>
+      <button  class="close" onclick="slideupCard()">
+        x
+      </button>
+    </div>
+    <button class="btn bg-gold" onclick="slideDownCard()"> presiona para pruebas</button>
+
+
+    <!-- Agregar jQuery desde CDN -->    
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
